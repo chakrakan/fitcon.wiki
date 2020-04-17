@@ -1,6 +1,6 @@
 Welcome to the fitcon wiki!
 
-## Abstract
+## Project Basis
 
 Every year, people plan new year resolutions. Many plans to make improvements to their health and wellness. Most will choose to sign up with the fitness club nearby. When signing up for fitness memberships, most of us will get a recommendation to enrol with a personal trainer. 
 
