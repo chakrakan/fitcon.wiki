@@ -1,4 +1,4 @@
-Welcome to the fitcon wiki!
+Welcome to the Fitcon wiki where you can find out more about the project.
 
 ## Project Basis
 
